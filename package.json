@@ -50,7 +50,7 @@
   "bugs": {
     "url": "https://github.com/awesome-lang-auth/awesome-node-auth/issues"
   },
-  "homepage": "https://www.awesomenodeauth.com/",
+  "homepage": "https://awesomelangauth.com/",
   "dependencies": {
     "bcryptjs": "^3.0.3",
     "jsonwebtoken": "^9.0.3",

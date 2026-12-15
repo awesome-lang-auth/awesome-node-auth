@@ -40,4 +40,4 @@ The demos work without a real `.env` file using safe fallback values, but you **
 ## In-memory store
 
 All demos use `InMemoryUserStore` — data is reset when the server restarts.
-Replace it with a real store from the [database docs](https://www.awesomenodeauth.com/docs/database).
+Replace it with a real store from the [database docs](https://awesomelangauth.com/docs/database).

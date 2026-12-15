@@ -128,7 +128,7 @@ app.use('/api', createJwksAuthMiddleware({
 
 > In **development**, if you omit `privateKey` an ephemeral keypair is auto-generated at startup.
 
-→ Full guide: [awesomenodeauth.com/docs/advanced/idp-mode](https://awesomenodeauth.com/docs/advanced/idp-mode)
+→ Full guide: [awesomelangauth.com/docs/advanced/idp-mode](https://awesomelangauth.com/docs/advanced/idp-mode)
 
 ---
 
@@ -246,7 +246,7 @@ The admin sign-in form checks the password only, with no second factor, and its 
 | Resource | Link |
 |---|---|
 | **Full reference** | [README.detailed.md](./README.detailed.md) |
-| **Wiki / Guides** | [awesomenodeauth.com](https://awesomenodeauth.com) |
+| **Wiki / Guides** | [awesomelangauth.com](https://awesomelangauth.com) |
 | **Changelog** | [CHANGELOG.md](./CHANGELOG.md) |
 | **Demo apps** | [demo/](./demo) |
 | **Framework examples** | [examples/](./examples) |

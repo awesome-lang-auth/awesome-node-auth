@@ -159,7 +159,7 @@ The `examples/` directory contains complete implementations for the most common 
 | `examples/sqlite-user-store.example.ts` | `better-sqlite3` store — production-ready SQL example |
 | `examples/mysql-user-store.example.ts` | `mysql2` store — MySQL / MariaDB example |
 | `examples/mongodb-user-store.example.ts` | `mongodb` store — MongoDB example |
-| *No code file needed* | `PostgREST` / `PHP-CRUD-API` integrations — wrap the generic `fetch` API and you won’t need to write any SQL ([see the wiki](https://www.awesomenodeauth.com/docs/database/database)) |
+| *No code file needed* | `PostgREST` / `PHP-CRUD-API` integrations — wrap the generic `fetch` API and you won’t need to write any SQL ([see the wiki](https://awesomelangauth.com/docs/database/database)) |
 | `examples/nestjs-integration.example.ts` | NestJS module, guard, controller and DI integration |
 | `examples/nextjs-integration.example.ts` | Next.js App Router & Pages Router integration |
 
